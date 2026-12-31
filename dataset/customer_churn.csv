@@ -1,0 +1,31 @@
+customer_id,age,tenure_months,monthly_charges,contract_type,internet_service,support_calls,payment_method,churn
+1001,22,2,85,Monthly,Fiber Optic,5,Electronic Check,Yes
+1002,45,48,55,Two Year,DSL,1,Credit Card,No
+1003,31,8,95,Monthly,Fiber Optic,4,Electronic Check,Yes
+1004,52,60,45,Two Year,DSL,0,Bank Transfer,No
+1005,28,14,75,One Year,Fiber Optic,3,Electronic Check,Yes
+1006,39,36,60,One Year,DSL,1,Credit Card,No
+1007,24,4,90,Monthly,Fiber Optic,6,Electronic Check,Yes
+1008,61,72,40,Two Year,No,0,Bank Transfer,No
+1009,34,10,80,Monthly,Fiber Optic,4,Electronic Check,Yes
+1010,47,54,50,Two Year,DSL,1,Credit Card,No
+1011,29,18,70,One Year,DSL,2,Bank Transfer,No
+1012,56,6,88,Monthly,Fiber Optic,5,Electronic Check,Yes
+1013,42,30,65,One Year,Fiber Optic,2,Credit Card,No
+1014,26,3,99,Monthly,Fiber Optic,7,Electronic Check,Yes
+1015,50,66,42,Two Year,DSL,0,Bank Transfer,No
+1016,37,24,72,One Year,Fiber Optic,3,Credit Card,No
+1017,23,5,92,Monthly,Fiber Optic,5,Electronic Check,Yes
+1018,58,84,38,Two Year,No,0,Bank Transfer,No
+1019,33,12,82,Monthly,DSL,4,Electronic Check,Yes
+1020,44,42,58,One Year,DSL,1,Credit Card,No
+1021,30,9,89,Monthly,Fiber Optic,6,Electronic Check,Yes
+1022,49,58,47,Two Year,DSL,0,Bank Transfer,No
+1023,36,20,68,One Year,Fiber Optic,2,Credit Card,No
+1024,27,7,94,Monthly,Fiber Optic,5,Electronic Check,Yes
+1025,54,70,43,Two Year,No,1,Bank Transfer,No
+1026,41,32,63,One Year,DSL,2,Credit Card,No
+1027,25,4,97,Monthly,Fiber Optic,7,Electronic Check,Yes
+1028,63,90,35,Two Year,No,0,Bank Transfer,No
+1029,32,11,78,Monthly,Fiber Optic,4,Electronic Check,Yes
+1030,46,50,52,Two Year,DSL,1,Credit Card,No
